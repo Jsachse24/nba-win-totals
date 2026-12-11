@@ -1,6 +1,6 @@
 {
  "season": "2026-27",
- "generated_at": "2026-12-10T08:00:13-08:00",
+ "generated_at": "2026-12-11T08:10:52-08:00",
  "opening_basis": "first_tracked",
  "first_tracked_at": "2026-10-05T13:32:01-07:00",
  "book_source": {
@@ -13,7 +13,7 @@
   "fanduel": {
    "ok": true,
    "url": "https://sportsbook.fanduel.com/navigation/nba?tab=regular-season-wins",
-   "fetched_at": "2026-12-10T08:00:13-08:00",
+   "fetched_at": "2026-12-11T08:10:52-08:00",
    "books": [
     "fanduel"
    ]
@@ -21,7 +21,7 @@
   "vegasinsider": {
    "ok": true,
    "url": "https://www.vegasinsider.com/nba/odds/win-totals/",
-   "fetched_at": "2026-12-10T08:00:13-08:00",
+   "fetched_at": "2026-12-11T08:10:52-08:00",
    "books": [
     "betmgm",
     "caesars",
@@ -38,8 +38,8 @@
    },
    "fanduel": {
     "total": 55.5,
-    "over": -110,
-    "under": -115
+    "over": -115,
+    "under": -110
    },
    "betmgm": {
     "total": 55.5,
@@ -59,18 +59,18 @@
     "under": null
    },
    "fanduel": {
-    "total": 24.5,
-    "over": -125,
-    "under": 100
+    "total": 25.5,
+    "over": -110,
+    "under": -115
    },
    "betmgm": {
     "total": 24.5,
-    "over": -125,
+    "over": -130,
     "under": null
    },
    "caesars": {
-    "total": 24.5,
-    "over": -125,
+    "total": null,
+    "over": null,
     "under": null
    }
   },
@@ -81,18 +81,18 @@
     "under": null
    },
    "fanduel": {
-    "total": 49.5,
-    "over": -120,
-    "under": -105
+    "total": 50.5,
+    "over": 100,
+    "under": -125
    },
    "betmgm": {
-    "total": 49.5,
-    "over": -120,
+    "total": 50.5,
+    "over": 100,
     "under": null
    },
    "caesars": {
-    "total": 49.5,
-    "over": -105,
+    "total": null,
+    "over": null,
     "under": null
    }
   },
@@ -104,17 +104,17 @@
    },
    "fanduel": {
     "total": 53.5,
-    "over": -115,
-    "under": -110
+    "over": 115,
+    "under": -140
    },
    "betmgm": {
-    "total": 53.5,
+    "total": 52.5,
     "over": -110,
     "under": null
    },
    "caesars": {
-    "total": 53.5,
-    "over": 100,
+    "total": null,
+    "over": null,
     "under": null
    }
   },
@@ -125,18 +125,18 @@
     "under": null
    },
    "fanduel": {
-    "total": 43.5,
-    "over": -105,
-    "under": -125
+    "total": 42.5,
+    "over": -120,
+    "under": -105
    },
    "betmgm": {
-    "total": 43.5,
-    "over": 100,
+    "total": 42.5,
+    "over": -120,
     "under": null
    },
    "caesars": {
-    "total": 43.5,
-    "over": -110,
+    "total": null,
+    "over": null,
     "under": null
    }
   },
@@ -148,12 +148,12 @@
    },
    "fanduel": {
     "total": 27.5,
-    "over": 100,
-    "under": -125
+    "over": -130,
+    "under": 105
    },
    "betmgm": {
     "total": 27.5,
-    "over": -105,
+    "over": -130,
     "under": null
    },
    "caesars": {
@@ -169,18 +169,18 @@
     "under": null
    },
    "fanduel": {
-    "total": 43.5,
-    "over": -105,
-    "under": -120
+    "total": 42.5,
+    "over": -130,
+    "under": 100
    },
    "betmgm": {
     "total": 43.5,
-    "over": 100,
+    "over": 105,
     "under": null
    },
    "caesars": {
-    "total": 43.5,
-    "over": 100,
+    "total": null,
+    "over": null,
     "under": null
    }
   },
@@ -192,17 +192,17 @@
    },
    "fanduel": {
     "total": 51.5,
-    "over": -115,
-    "under": -110
+    "over": -105,
+    "under": -120
    },
    "betmgm": {
     "total": 51.5,
-    "over": -110,
+    "over": 100,
     "under": null
    },
    "caesars": {
-    "total": 51.5,
-    "over": -105,
+    "total": null,
+    "over": null,
     "under": null
    }
   },
@@ -213,9 +213,9 @@
     "under": null
    },
    "fanduel": {
-    "total": 40.5,
-    "over": -105,
-    "under": -125
+    "total": 39.5,
+    "over": -120,
+    "under": -105
    },
    "betmgm": {
     "total": 39.5,
@@ -223,8 +223,8 @@
     "under": null
    },
    "caesars": {
-    "total": 39.5,
-    "over": -115,
+    "total": null,
+    "over": null,
     "under": null
    }
   },
@@ -236,17 +236,17 @@
    },
    "fanduel": {
     "total": 20.5,
-    "over": -130,
-    "under": 105
+    "over": -120,
+    "under": -105
    },
    "betmgm": {
     "total": 20.5,
-    "over": -125,
+    "over": -120,
     "under": null
    },
    "caesars": {
-    "total": 21.5,
-    "over": -110,
+    "total": null,
+    "over": null,
     "under": null
    }
   },
@@ -257,9 +257,9 @@
     "under": null
    },
    "fanduel": {
-    "total": 45.5,
-    "over": 110,
-    "under": -135
+    "total": 44.5,
+    "over": -130,
+    "under": 100
    },
    "betmgm": {
     "total": 44.5,
@@ -279,18 +279,18 @@
     "under": null
    },
    "fanduel": {
-    "total": 29.5,
-    "over": -110,
-    "under": -115
+    "total": 28.5,
+    "over": 100,
+    "under": -125
    },
    "betmgm": {
-    "total": 29.5,
-    "over": -110,
+    "total": 28.5,
+    "over": 105,
     "under": null
    },
    "caesars": {
-    "total": 29.5,
-    "over": 100,
+    "total": null,
+    "over": null,
     "under": null
    }
   },
@@ -302,17 +302,17 @@
    },
    "fanduel": {
     "total": 48.5,
-    "over": -105,
-    "under": -120
+    "over": -125,
+    "under": -105
    },
    "betmgm": {
     "total": 48.5,
-    "over": 105,
+    "over": -120,
     "under": null
    },
    "caesars": {
-    "total": 48.5,
-    "over": -130,
+    "total": null,
+    "over": null,
     "under": null
    }
   },
@@ -324,12 +324,12 @@
    },
    "fanduel": {
     "total": 43.5,
-    "over": 100,
-    "under": -125
+    "over": -105,
+    "under": -120
    },
    "betmgm": {
     "total": 43.5,
-    "over": 105,
+    "over": -105,
     "under": null
    },
    "caesars": {
@@ -346,17 +346,17 @@
    },
    "fanduel": {
     "total": 28.5,
-    "over": -105,
-    "under": -120
+    "over": -125,
+    "under": -105
    },
    "betmgm": {
     "total": 28.5,
-    "over": 100,
+    "over": -120,
     "under": null
    },
    "caesars": {
-    "total": 28.5,
-    "over": -105,
+    "total": null,
+    "over": null,
     "under": null
    }
   },
@@ -367,18 +367,18 @@
     "under": null
    },
    "fanduel": {
-    "total": 48.5,
-    "over": 110,
-    "under": -140
+    "total": 46.5,
+    "over": -125,
+    "under": 100
    },
    "betmgm": {
     "total": 47.5,
-    "over": -125,
+    "over": 105,
     "under": null
    },
    "caesars": {
-    "total": 47.5,
-    "over": -115,
+    "total": null,
+    "over": null,
     "under": null
    }
   },
@@ -390,17 +390,17 @@
    },
    "fanduel": {
     "total": 53.5,
-    "over": -135,
-    "under": 105
+    "over": -110,
+    "under": -115
    },
    "betmgm": {
     "total": 53.5,
-    "over": -120,
+    "over": -110,
     "under": null
    },
    "caesars": {
-    "total": 54.5,
-    "over": 100,
+    "total": null,
+    "over": null,
     "under": null
    }
   },
@@ -411,18 +411,18 @@
     "under": null
    },
    "fanduel": {
-    "total": 47.5,
-    "over": -120,
-    "under": -105
+    "total": 48.5,
+    "over": -105,
+    "under": -120
    },
    "betmgm": {
     "total": 47.5,
-    "over": -120,
+    "over": -130,
     "under": null
    },
    "caesars": {
-    "total": 47.5,
-    "over": 100,
+    "total": null,
+    "over": null,
     "under": null
    }
   },
@@ -434,17 +434,17 @@
    },
    "fanduel": {
     "total": 49.5,
-    "over": -115,
-    "under": -110
+    "over": -105,
+    "under": -120
    },
    "betmgm": {
     "total": 49.5,
-    "over": -120,
+    "over": -105,
     "under": null
    },
    "caesars": {
-    "total": 49.5,
-    "over": -130,
+    "total": null,
+    "over": null,
     "under": null
    }
   },
@@ -455,18 +455,18 @@
     "under": null
    },
    "fanduel": {
-    "total": 27.5,
-    "over": -135,
-    "under": 105
+    "total": 28.5,
+    "over": -120,
+    "under": -105
    },
    "betmgm": {
-    "total": 27.5,
-    "over": -110,
+    "total": 28.5,
+    "over": -120,
     "under": null
    },
    "caesars": {
-    "total": 28.5,
-    "over": -105,
+    "total": null,
+    "over": null,
     "under": null
    }
   },
@@ -477,18 +477,18 @@
     "under": null
    },
    "fanduel": {
-    "total": 42.5,
-    "over": -115,
-    "under": -110
+    "total": 43.5,
+    "over": -110,
+    "under": -120
    },
    "betmgm": {
     "total": 42.5,
-    "over": -105,
+    "over": -130,
     "under": null
    },
    "caesars": {
-    "total": 42.5,
-    "over": -105,
+    "total": null,
+    "over": null,
     "under": null
    }
   },
@@ -500,12 +500,12 @@
    },
    "fanduel": {
     "total": 25.5,
-    "over": -105,
-    "under": -120
+    "over": 100,
+    "under": -125
    },
    "betmgm": {
     "total": 25.5,
-    "over": -105,
+    "over": 100,
     "under": null
    },
    "caesars": {
@@ -521,18 +521,18 @@
     "under": null
    },
    "fanduel": {
-    "total": 53.5,
-    "over": 100,
-    "under": -125
+    "total": 52.5,
+    "over": -110,
+    "under": -115
    },
    "betmgm": {
-    "total": 53.5,
-    "over": -110,
+    "total": 52.5,
+    "over": -115,
     "under": null
    },
    "caesars": {
-    "total": 53.5,
-    "over": -105,
+    "total": null,
+    "over": null,
     "under": null
    }
   },
@@ -544,17 +544,17 @@
    },
    "fanduel": {
     "total": 36.5,
-    "over": -120,
-    "under": -105
+    "over": -110,
+    "under": -115
    },
    "betmgm": {
     "total": 36.5,
-    "over": -120,
+    "over": -110,
     "under": null
    },
    "caesars": {
-    "total": 36.5,
-    "over": -130,
+    "total": null,
+    "over": null,
     "under": null
    }
   },
@@ -566,17 +566,17 @@
    },
    "fanduel": {
     "total": 15.5,
-    "over": 105,
-    "under": -135
+    "over": -125,
+    "under": 100
    },
    "betmgm": {
-    "total": 14.5,
-    "over": -130,
+    "total": 15.5,
+    "over": -120,
     "under": null
    },
    "caesars": {
-    "total": 14.5,
-    "over": 100,
+    "total": null,
+    "over": null,
     "under": null
    }
   },
@@ -588,17 +588,17 @@
    },
    "fanduel": {
     "total": 40.5,
-    "over": -110,
-    "under": -115
+    "over": -125,
+    "under": 100
    },
    "betmgm": {
     "total": 40.5,
-    "over": -110,
+    "over": -120,
     "under": null
    },
    "caesars": {
-    "total": 40.5,
-    "over": -120,
+    "total": null,
+    "over": null,
     "under": null
    }
   },
@@ -609,13 +609,13 @@
     "under": null
    },
    "fanduel": {
-    "total": 57.5,
-    "over": -145,
-    "under": 115
+    "total": 58.5,
+    "over": -120,
+    "under": -105
    },
    "betmgm": {
-    "total": 57.5,
-    "over": -125,
+    "total": 58.5,
+    "over": -120,
     "under": null
    },
    "caesars": {
@@ -631,13 +631,13 @@
     "under": null
    },
    "fanduel": {
-    "total": 42.5,
-    "over": 100,
-    "under": -125
+    "total": 41.5,
+    "over": -120,
+    "under": -105
    },
    "betmgm": {
-    "total": 42.5,
-    "over": 100,
+    "total": 41.5,
+    "over": -120,
     "under": null
    },
    "caesars": {
@@ -654,17 +654,17 @@
    },
    "fanduel": {
     "total": 24.5,
-    "over": -115,
-    "under": -110
+    "over": -105,
+    "under": -125
    },
    "betmgm": {
     "total": 24.5,
-    "over": -110,
+    "over": 100,
     "under": null
    },
    "caesars": {
-    "total": 24.5,
-    "over": -115,
+    "total": null,
+    "over": null,
     "under": null
    }
   },
